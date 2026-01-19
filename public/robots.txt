@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /sw.js
+Disallow: /workbox-*.js
+Disallow: /registerSW.js
+
+Sitemap: https://network.betax.dev/sitemap.xml

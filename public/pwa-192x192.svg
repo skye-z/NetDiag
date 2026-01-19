@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="512" height="512" rx="64" fill="#6D28D9"/>
+  
+  <!-- 节点 N 形状 -->
+  <circle cx="128" cy="128" r="32" fill="#FFFFFF"/>
+  <circle cx="128" cy="384" r="32" fill="#FFFFFF"/>
+  <circle cx="384" cy="256" r="32" fill="#FFFFFF"/>
+  
+  <!-- 连接线 -->
+  <path d="M128 160 L128 352" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <path d="M128 160 L384 256 L128 352" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  
+  <!-- 装饰小圆点 -->
+  <circle cx="256" cy="256" r="8" fill="#FFFFFF"/>
+  <circle cx="384" cy="256" r="16" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+</svg>
